@@ -1,5 +1,1 @@
-
-Features
-Task
-Evaluation Criteria
-Retrospective
+[Sprint 1]
