@@ -1,5 +1,5 @@
 ## Sprint 3 Plan 
-**Goal** a working API can send valid queue information after updating queue change from any update request. API can handle the walk-in queue and validate a vaccination right **Working duration** is between 27 Oct - 11 Nov.
+**Goal** a working API can send valid queue information after updating queue change from any update request. API can handle the walk-in queue and validate a vaccination right **Working duration** is between 27 Oct - 4 Nov.
 
 ## Features
 1. API can arrange the vaccination queue from registration data.
