@@ -25,6 +25,7 @@ End Date: Tuesday 16 Nov 2021
 ## Entry/Exit Criteria
 
 Entry: The reservation router can interacted with the Government API.
+
 Exit: All test cases should pass and must reach at least 80% coverage
 
 ## What to test
