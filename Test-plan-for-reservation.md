@@ -17,3 +17,11 @@
 
 start date: Sunday 14 Nov 2021
 end date: Tuesday 16 Nov 2021
+
+## Entry/Exit Criteria
+
+Entry: 
+Exit:
+
+## What to test
+
