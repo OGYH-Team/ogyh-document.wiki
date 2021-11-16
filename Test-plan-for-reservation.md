@@ -12,21 +12,21 @@
 
 • FastAPI TestClient
 
-• requests_mock
+• Requests_mock
 
-• coverage
+• Coverage
 
 ## Test Schedule
 
-Start Date: Sunday 14 Nov 2021
-
-End Date: Tuesday 16 Nov 2021
+| Start Date | End Date |
+| ---------- | -------- |
+| Sunday 14 Nov 2021 | Tuesday 16 Nov 2021 |
 
 ## Entry/Exit Criteria
 
-Entry: The reservation router can interacted with the Government API.
+**Entry**: The reservation router can interacted with the Government API.
 
-Exit: All test cases should pass and must reach at least 80% coverage
+**Exit**: All test cases should pass and must reach at least 80% coverage
 
 ## What to test
 
