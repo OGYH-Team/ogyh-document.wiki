@@ -8,16 +8,18 @@
 # Test Tools
 * Python unittest
 * FastAPI TestClient
-* requests_mock   
-* coverage
+* Requests_mock   
+* Coverage
 
 # Test Schedule
-Start Date: Thursday 11 Nov 2021  
-End Date: Sunday 14 Nov 2021
+
+| Start Date | End Date |
+| ---------- | -------- |
+| Thursday 11 Nov 2021 | Sunday 14 Nov 2021 |
 
 # Entry/Exit Criteria
-Entry: The service site router has been implemented and is fully functional     
-Exit: All test cases should pass and must reach at least 80% coverage
+**Entry**: The service site router has been implemented and is fully functional     
+**Exit**: All test cases should pass and must reach at least 80% coverage
 
 
 # What to test
