@@ -2,7 +2,7 @@
 **Goal** a working API can arrange queues into 9-time slots. Service site information can retrieve updated delete create from API **Working duration** is between 4 Nov. - 11 Nov.
 
 ## Features
-1. CRUD from API
+1. CRUD from API on each service site
 2. API can arrange incoming queues into 9-time slots
 
 ## Tasks
