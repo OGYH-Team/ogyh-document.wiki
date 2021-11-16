@@ -25,3 +25,8 @@ Exit:
 
 ## What to test
 
+1. Reservation information can be retrieved from API
+
+2. Reservation information can be cancelled according to citizen_id
+
+3. Reservation information can be updated according to citizen_id
