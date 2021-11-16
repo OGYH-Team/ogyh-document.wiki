@@ -2,3 +2,18 @@
 
 [`app/routers/reservation.py`](https://github.com/OGYH-Team/ogyh-backend/blob/main/app/routers/reservation.py)
 
+## Covering Iteration
+
+
+
+## Test Tools
+
+• Python unittest
+• FastAPI TestClient
+• requests_mock
+• coverage
+
+## Test Schedule
+
+start date: Sunday 14 Nov 2021
+end date: Tuesday 16 Nov 2021
