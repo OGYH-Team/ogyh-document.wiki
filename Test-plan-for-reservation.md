@@ -9,8 +9,11 @@
 ## Test Tools
 
 • Python unittest
+
 • FastAPI TestClient
+
 • requests_mock
+
 • coverage
 
 ## Test Schedule
