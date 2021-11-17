@@ -8,8 +8,8 @@
 # Test Tools
 * Python unittest
 * FastAPI TestClient
-* Requests_mock   
-* Coverage
+* requests_mock   
+* coverage
 
 # Test Schedule
 
