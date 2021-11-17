@@ -13,9 +13,9 @@
 
 • FastAPI TestClient
 
-• Requests_mock
+• requests_mock
 
-• Coverage
+• coverage
 
 ## Test Schedule
 
