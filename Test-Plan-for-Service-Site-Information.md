@@ -24,20 +24,20 @@
 
 # What to test
 1. Service site information can be created from the API
-> * Test insert service site with a valid request body
-> * Test insert service site with an invalid request body
+* Test insert service site with a valid request body
+* Test insert service site with an invalid request body
 
 2. Service site information can be retrieved from the API
-> * Test retrieve all service site information
-> * Test retrieve specific service site information
-> * Test retrieve invalid service site information   
+* Test retrieve all service site information
+* Test retrieve specific service site information
+* Test retrieve invalid service site information   
 
 3. Service site information can be updated from the API
-> * Test update service site information with a valid request body
-> * Test update service site information with an invalid request body
+* Test update service site information with a valid request body
+* Test update service site information with an invalid request body
 
 4. Service site information can be deleted from the API
-> * Test delete valid service site 
-> * Test delete service site that haven't been created
-> * Test delete invalid service site id
+* Test delete valid service site 
+* Test delete service site that haven't been created
+* Test delete invalid service site id
 
